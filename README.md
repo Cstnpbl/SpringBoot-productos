@@ -112,7 +112,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 1. Documentación Completa de Endpoints en Swagger UI
 
-![Tabla de Endpoints](./images/6\ -\ Tabla\ Productos.png)
+<img width="1142" height="364" alt="Todos los endpoints" src="https://github.com/user-attachments/assets/c4b42dd2-1238-47d8-ab8d-a529f2fc0950" />
 
 **Descripción**: Se visualiza la interfaz principal de Swagger UI con la documentación completa de todos los endpoints de la API. Se muestra la estructura de operaciones GET, POST, PUT, PATCH y DELETE con sus rutas, parámetros y esquemas de datos.
 
@@ -120,7 +120,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 2. Prueba Exitosa de POST - Creación de Producto
 
-![Creación Exitosa](./images/1\ -\ Creacion\ exitosa.png)
+<img width="1438" height="1436" alt="1 - Creacion exitosa" src="https://github.com/user-attachments/assets/24314571-a320-4d84-bc5c-bb7cbb50696a" />
 
 **Descripción**: Demuestra la creación exitosa de un producto a través del endpoint **POST** `/api/productos`. La respuesta retorna:
 - ✅ Código HTTP **201 Created**
@@ -131,7 +131,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 3. Prueba GET - Listando Todos los Productos
 
-![Listar Todos](./images/2\ -\ Listar\ todos\ los\ productos.png)
+<img width="1424" height="1192" alt="2 - Listar todos los productos" src="https://github.com/user-attachments/assets/cf07af73-625d-4147-a350-3ddad7e3f67f" />
 
 **Descripción**: Muestra el resultado del endpoint **GET** `/api/productos`:
 - ✅ Código HTTP **200 OK**
@@ -142,7 +142,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 4. Prueba GET - Filtrar por Categoría
 
-![Listar por Categoría](./images/2\ -\ Listar\ por\ categoria.png)
+<img width="1420" height="1054" alt="2 - Listar por categoria" src="https://github.com/user-attachments/assets/211419f6-fa6d-4959-bf70-aceec6dc477f" />
 
 **Descripción**: Demuestra el endpoint **GET** `/api/productos/categoria/{categoria}`:
 - ✅ Código HTTP **200 OK**
@@ -153,7 +153,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 5. Error 404 - Producto No Encontrado
 
-![Error 404](./images/3\ -\ Obtener\ producto\ ID\ inexistente\ error\ 404.png)
+<img width="1416" height="872" alt="3 - Obtener producto ID inexistente error 404" src="https://github.com/user-attachments/assets/02f56da6-884d-451e-b102-f00f035a1f40" />
 
 **Descripción**: Captura que demuestra el manejo de excepciones cuando se intenta obtener un producto con ID inexistente:
 - ❌ Código HTTP **404 Not Found**
@@ -164,7 +164,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 6. Error 400 - Validación Fallida
 
-![Error 400 de Validación](./images/3\ -\ Obtener\ producto\ ID\ inexistente\ error\ 404.png)
+<img width="1148" height="1152" alt="7 - Error 400" src="https://github.com/user-attachments/assets/0464a852-b264-460c-9ba5-8e600653ddd7" />
 
 **Descripción**: Muestra el manejo de errores de validación en POST o PUT:
 - ❌ Código HTTP **400 Bad Request**
@@ -175,7 +175,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 7. Actualizar Producto Completo (PUT)
 
-![Actualizar Todo](./images/4\ -\ Actualizar\ todo.png)
+<img width="1140" height="1218" alt="4 - Actualizar todo" src="https://github.com/user-attachments/assets/e130d05e-2e20-4ad2-9a66-14e670f6161c" />
 
 **Descripción**: Demuestra la actualización completa de un producto usando **PUT** `/api/productos/{id}`:
 - ✅ Código HTTP **200 OK**
@@ -186,7 +186,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 8. Actualizar Solo el Stock (PATCH)
 
-![Actualizar Stock](./images/4\ -\ Actualizar\ solo\ stock.png)
+<img width="1430" height="1472" alt="4 - Actualizar solo stock" src="https://github.com/user-attachments/assets/2f2e2169-a573-45e2-a465-03657f8bacab" />
 
 **Descripción**: Demuestra la actualización parcial usando **PATCH** `/api/productos/{id}/stock`:
 - ✅ Código HTTP **200 OK**
@@ -197,7 +197,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 9. Eliminación Exitosa (DELETE)
 
-![Eliminado Exitoso](./images/5\ -\ eliminado\ exitoso.png)
+<img width="1144" height="830" alt="5 - eliminado exitoso" src="https://github.com/user-attachments/assets/ecf8e0cb-735b-4602-ad3b-568582978e12" />
 
 **Descripción**: Muestra la eliminación exitosa de un producto:
 - ✅ Código HTTP **204 No Content**
@@ -208,7 +208,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 10. Error al Eliminar Producto Inexistente
 
-![Error Eliminar](./images/5\ -\ Intentar\ eliminar\ objeto\ eliminado\ \(error\).png)
+<img width="1144" height="858" alt="5 - Intentar eliminar objeto eliminado (error)" src="https://github.com/user-attachments/assets/dbfca568-cb5b-42a2-87f0-409742241158" />
 
 **Descripción**: Intento de eliminar un producto que no existe:
 - ❌ Código HTTP **404 Not Found**
@@ -218,7 +218,7 @@ java -jar target/productos-api-0.0.1-SNAPSHOT.jar
 
 ### 11. Base de Datos H2 - Consola con Datos Persistidos
 
-![Consola H2](./images/6\ -\ Tabla\ Productos.png)
+<img width="1578" height="884" alt="6 - Tabla Productos" src="https://github.com/user-attachments/assets/8d4831d9-5033-4ddb-b71a-5d3a86a84625" />
 
 **Descripción**: Muestra la consola H2 con todos los datos persistidos:
 - ✅ Acceso a `http://localhost:8080/h2-console`
@@ -307,8 +307,3 @@ En conclusión, este proyecto me enseñó que desarrollar una buena API es más 
 
 **Nombre**: Cristian Gonzalo Puebla  
 **Legajo**: 48676
-
----
-
-**Última actualización**: 11 de Noviembre, 2025
-
